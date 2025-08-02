@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "348483372841",
+    "project_id": "chatup-68cf3",
+    "storage_bucket": "chatup-68cf3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348483372841:android:004757e79145d8d5f09938",
+        "android_client_info": {
+          "package_name": "com.example.chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhexI5wH5fVZ5sfnxtVaR0fZC01D8hRps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
